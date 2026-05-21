@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+env/
+venv/
+
+# Environment files - CRITICAL SECURITY
+.env
+.env.*
+!.env.example
+
+# Project specific
+uploads/
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Security - Never commit
+*.key
+*.pem
+secrets.json
